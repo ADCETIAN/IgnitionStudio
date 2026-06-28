@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "name": "sample1",
+  "window": {
+    "width": 1200,
+    "height": 800
+  },
+  "tabs": [
+    {
+      "instrument": "onboard_led",
+      "title": "Onboard LED",
+      "state": {
+        "running": false,
+        "channels": [
+          {
+            "channel": 1,
+            "value": false
+          },
+          {
+            "channel": 2,
+            "value": false
+          },
+          {
+            "channel": 3,
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "instrument": "logic_inputs",
+      "title": "Logic Inputs",
+      "state": {
+        "running": false,
+        "channels": [
+          {
+            "channel": 1,
+            "value": false
+          },
+          {
+            "channel": 2,
+            "value": false
+          },
+          {
+            "channel": 3,
+            "value": false
+          },
+          {
+            "channel": 4,
+            "value": false
+          }
+        ]
+      }
+    },
+    {
+      "instrument": "scope",
+      "title": "Scope",
+      "state": {
+        "running": false
+      }
+    }
+  ],
+  "active_tab": 1
+}
